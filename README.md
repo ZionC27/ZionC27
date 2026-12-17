@@ -1,44 +1,40 @@
-<div align="center">
+# Zion Chong
 
-# 👋 Hi, I'm Zion!
+**Computer vision & industrial IoT** · Greater Toronto Area, Canada · [LinkedIn](https://www.linkedin.com/in/zion-c/)
 
-### 🤖 AI & Machine Vision Developer · Toronto
+I build software that helps mining operators measure what’s happening in a processing plant. At Molycop, I work on everything from training vision models to commissioning systems on site.
 
-I build intelligent systems that see, understand, and interact with the visual world in the **mining industry** — from object detection and segmentation to real-time video analytics. Also passionate about **IoT and edge devices** for smart, connected applications.
+One question I keep coming back to is **how can a camera tell whether the process changed or the lens just got dirty?** That’s why I work on camera health alongside the measurements themselves.
 
-🌱 **Currently working on** a computer vision system
+## What I build
 
-Open to collaborations on computer vision projects and research. Thanks for visiting! 🚀
+| On the plant floor | Behind the scenes |
+| :--- | :--- |
+| **Flotation cells** | Segment bubbles, track changes in froth colour and flag obstructed camera views. |
+| **Conveyor belts** | Estimate rock size distributions from images and explore how stereo depth can improve those estimates. |
+| **Grinding mills** | Combine RFID reads, weight measurements and LoRa messages to track grinding media deliveries and report them to plant control systems. |
 
-## 💻 Tech Stack
+## Selected public projects
 
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![CUDA](https://img.shields.io/badge/cuda-%2376B900.svg?style=for-the-badge&logo=nvidia&logoColor=white)
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase&logoColor=white)
-![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+[**Computational art**](https://github.com/ZionC27/Computational-Art-with-Genetic-algorithm) · Python  
+Can a genetic algorithm recreate an image? Each generation gets a little closer to the reference by selecting the best candidates.
 
-## 🌐 Socials
+[**Speech emotion recognition**](https://github.com/ZionC27/Speech-Emotion-Recognition) · Machine learning  
+I explored how convolutional and recurrent neural networks pick up emotional cues in recorded speech.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zion-c/)
+[**Workplace safety monitoring**](https://github.com/ZionC27/IoT-Workplace-Safety-and-Security--Monitoring-with-Cloud-Processing) · IoT  
+I connected workplace sensors to a cloud application so their readings could be monitored remotely.
 
-### 📊 GitHub Stats
+<details>
+<summary><strong>Tools I use</strong></summary>
 
-![](https://github-readme-stats.vercel.app/api?username=ZionC27&theme=dark&hide_border=true&include_all_commits=false&count_private=true)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ZionC27&theme=dark&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
+- **Vision and inference** — Python, OpenCV, YOLO, ONNX Runtime, TensorRT
+- **Hardware and communications** — C++, ESP32, Raspberry Pi, RFID, LoRa, MQTT
+- **Plant and cloud integration** — OPC UA, Modbus TCP, AWS IoT Core, DynamoDB
+- **Applications** — C#, SQL Server, JavaScript, React
 
-![](https://nirzak-streak-stats.vercel.app/?user=ZionC27&theme=dark&hide_border=true)
+</details>
 
-</div>
+---
+
+Outside work, I shoot film and tinker with electronics. If you’re building a vision system that needs to run on a small device, [I’d love to compare notes](https://www.linkedin.com/in/zion-c/).
